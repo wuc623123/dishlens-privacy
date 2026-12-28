@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>盤記 Dishlens 隱私權政策 / Privacy Policy</title>
+<style>
+body{font:16px/1.7 system-ui,sans-serif;max-width:760px;margin:2em auto;padding:0 1em;color:#1d2a30}
+h1{font-size:1.5em}h2{font-size:1.15em;margin-top:1.6em}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccd;padding:.4em .6em;text-align:left;vertical-align:top}
+hr{margin:3em 0}.muted{color:#667}
+</style>
+</head>
+<body>
+<!-- 公開版：https://wuc623123.github.io/dishlens-privacy/（改了要同步推上去）；並和 資料安全性表單.md 保持一致 -->
+<h1>「盤記 Dishlens」隱私權政策</h1>
+<p class="muted">開發者：Hearthforge Studio（個人開發者）｜生效日：2026-12-28｜伺服器位置：台灣｜聯絡信箱：<a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a></p>
+
+<h2>一句話</h2>
+<p>你的飲食紀錄、餐點縮圖、問卷和體重都只存在你的手機上。只有你按「拍照辨識」、「料理」搜尋、「AI 食譜」或「AI 營養問答」時，那張照片或那些文字（營養問答會附上問卷摘要）會經由我們的伺服器送到 Google Gemini；伺服器不存照片、不存文字。只有你主動「回報問題／建議」時，那則內容才會保存下來。沒有帳號、沒有廣告、沒有分析追蹤。</p>
+
+<h2>離開手機的資料</h2>
+<table>
+<tr><th>資料</th><th>什麼時候送出</th><th>送去哪裡、做什麼</th><th>保留多久</th></tr>
+<tr><td>餐點照片（縮到長邊 1024 像素的 JPEG）</td><td>你拍照或從相簿選一張照片辨識時</td><td>我們的辨識伺服器轉送給 Google Gemini API，估算品項、熱量和營養素後把結果傳回 App</td><td>伺服器只在記憶體處理這一次請求，不寫入硬碟、不留存。Google 的保留方式見下方「Google Gemini」</td></tr>
+<tr><td>你在「料理」頁輸入的菜名（最多 40 字）</td><td>按搜尋時</td><td>同上，由 Gemini 估算常見版本的熱量</td><td>同上</td></tr>
+<tr><td>你在「AI 食譜」輸入的食材（最多 200 字）</td><td>按「出食譜」時</td><td>同上，由 Gemini 出食譜與一人份營養</td><td>同上</td></tr>
+<tr><td>你在「AI 營養問答」輸入的問題（最多 200 字），連同問卷摘要：性別、年齡、身高、最新體重、目標、飲食類型、每日熱量與營養素目標</td><td>按「問」時</td><td>同上，讓 Gemini 依你的資料回答；回答若含治療、診斷等醫療字眼會被伺服器整則換成「請詢問醫師或營養師」</td><td>同上</td></tr>
+<tr><td>裝置識別碼（Android ID）</td><td>每次辨識或料理搜尋</td><td>計算每台裝置每天的免費辨識次數</td><td>只存在伺服器記憶體，每天台灣時間午夜清空（伺服器重啟也會清空）</td></tr>
+<tr><td>IP 位址</td><td>每次連線</td><td>每個 IP 每天的次數上限，防止濫用；不拿來推算你的位置</td><td>同上，每天清空</td></tr>
+<tr><td>你在「設定 → 回報問題／建議」寫的內容（最多 1000 字）、選填的 email，以及 App 版本、Android 版本、手機型號、語系</td><td>按「送出」時</td><td>我們的回饋伺服器，只拿來修問題、改進 App，留了 email 才會回信；不送給 Gemini 或其他第三方</td><td>保存到問題處理完畢；不存 IP 與裝置識別碼。可寫信到聯絡信箱要求刪除</td></tr>
+</table>
+<p>伺服器發生錯誤時只記錄錯誤類型，不記錄照片、文字、裝置識別碼或 IP。上表的資料不會出售、不用於廣告，也不會給 Google Gemini 以外的第三方。</p>
+
+<h2>Google Gemini</h2>
+<p>我們使用 Gemini API 的付費服務。依 Google 的 <a href="https://ai.google.dev/gemini-api/terms">Gemini API 附加服務條款</a>，付費服務的照片與回應<b>不會被拿來改進 Google 的產品或訓練模型</b>；Google 會保留一段有限期間，只用於偵測違反使用政策的行為與法律要求的揭露。照片可能在 Google 設有設施的國家暫存處理。</p>
+
+<h2>只存在手機上的資料</h2>
+<table>
+<tr><th>資料</th><th>用途</th><th>存放</th></tr>
+<tr><td>飲食紀錄（品名、份量、熱量、營養素、餐別、時間）</td><td>今日頁、日曆、紀錄詳情</td><td>App 內的資料庫</td></tr>
+<tr><td>餐點縮圖（長邊 480 像素）</td><td>紀錄裡的小圖和大圖</td><td>App 的私有資料夾；刪掉紀錄就一併刪除</td></tr>
+<tr><td>首次問卷（性別、年齡、身高、體重、活動量、目標）與每日體重</td><td>計算每日熱量和營養素目標；使用 AI 營養問答時摘要會附在問題裡送出（見上表）</td><td>App 內的資料庫</td></tr>
+<tr><td>從 Health Connect 讀取的體重、步數、運動消耗（只在你按「連接 Health Connect」並授權後）</td><td>體重寫進每日體重（那天已有的不覆蓋，最新一筆會更新每日目標）；步數與運動消耗只顯示在今日頁、不另外存</td><td>App 內的資料庫；不寫回 Health Connect、不傳到伺服器（但匯入的體重若成為最新一筆，使用 AI 營養問答時會跟其他問卷摘要一起送出，見上表）</td></tr>
+<tr><td>免費次數快取、設定</td><td>顯示剩餘次數</td><td>App 內的資料庫</td></tr>
+</table>
+<p>「食材」與「自己配」查的是 App 內建的衛福部食品營養成分資料庫，不連網。</p>
+<p>如果你在手機開了 Android 系統備份，系統會把 App 資料加密備份到<b>你自己的</b> Google 帳戶，換手機時可還原。這是 Android 的功能，我們看不到這些備份；不想備份可在系統設定關閉。</p>
+
+<h2>權限</h2>
+<ul>
+<li><b>相機</b>：只在你按「拍照」時使用。第一次會先說明用途；不允許也能從相簿選照片或用文字搜尋。</li>
+<li><b>相簿</b>：使用系統的照片選擇器，App 只拿得到你選的那一張。</li>
+<li><b>網路</b>：只用來送出上表的請求。</li>
+<li><b>Health Connect（體重、步數、運動消耗，只讀）</b>：選用，在「設定 → Health Connect」按連接才會詢問；隨時可在 Health Connect 撤銷。</li>
+</ul>
+
+<h2>付費</h2>
+<p>訂閱付款由 Google Play 處理，本 App 拿不到你的付款資訊。Google 的資料處理方式見 Google 隱私權政策。</p>
+
+<h2>年齡</h2>
+<p>本 App 僅供 18 歲以上使用，不以未成年人為對象，也不會刻意收集未成年人的資料。</p>
+
+<h2>刪除資料</h2>
+<p>伺服器不保存你的照片或文字，裝置識別碼與 IP 每天自動清空。唯一保存的是你送出的回報或建議；要刪除請寫信到聯絡信箱，附上大約送出時間或內容，我們找到後刪除。手機上的紀錄可在紀錄詳情頁逐筆刪除；要一次刪除全部（紀錄、照片、問卷、體重），到 App 的「設定 → 清除所有資料」，確認兩次後立即刪除、無法復原。系統「設定 → 應用程式 → 盤記 → 儲存空間 → 清除資料」或解除安裝 App 也會刪除全部資料。</p>
+
+<h2>醫療聲明</h2>
+<p>熱量與營養素是 AI 估算，僅供參考。本 App 非醫療器材，不提供診斷、治療或醫療建議。</p>
+
+<h2>政策變更</h2>
+<p>政策若有變更，會更新本頁並修改生效日。</p>
+
+<hr>
+
+<h1 lang="en">Dishlens — Privacy Policy</h1>
+<div lang="en">
+<p class="muted">Developer: Hearthforge Studio (individual developer) | Effective date: 2026-12-28 | Server location: Taiwan | Contact: <a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a></p>
+
+<h2>In short</h2>
+<p>Your food log, meal thumbnails, questionnaire answers and weight stay on your phone. Only when you tap "scan", search on the "Dishes" tab, or use "AI recipes" or "AI nutrition Q&amp;A" is that photo or text (Q&amp;A also includes a summary of your questionnaire) sent through our server to Google Gemini. Our server does not keep photos or text. Only a problem report or suggestion you choose to send is kept. There are no accounts, no ads and no analytics.</p>
+
+<h2>Data that leaves your phone</h2>
+<table>
+<tr><th>Data</th><th>When it is sent</th><th>Where it goes and why</th><th>How long it is kept</th></tr>
+<tr><td>Meal photo (JPEG resized to 1024 px on the long side)</td><td>When you take or pick a photo to scan</td><td>Our server forwards it to the Google Gemini API, which estimates the items, calories and macros; the result is sent back to the app</td><td>Our server handles it in memory for that one request and never writes it to disk. For Google, see "Google Gemini" below</td></tr>
+<tr><td>Dish name you type on the "Dishes" tab (up to 40 characters)</td><td>When you search</td><td>Same as above; Gemini estimates common versions of the dish</td><td>Same as above</td></tr>
+<tr><td>Ingredients you type in "AI recipes" (up to 200 characters)</td><td>When you tap to get recipes</td><td>Same as above; Gemini suggests recipes with per-serving nutrition</td><td>Same as above</td></tr>
+<tr><td>Question you type in "AI nutrition Q&amp;A" (up to 200 characters), with a questionnaire summary: sex, age, height, latest weight, goal, diet type, daily calorie and macro targets</td><td>When you tap to ask</td><td>Same as above, so Gemini can answer based on your data; if an answer contains medical words such as treatment or diagnosis, the server replaces it with "please ask a doctor or dietitian"</td><td>Same as above</td></tr>
+<tr><td>Device identifier (Android ID)</td><td>Each scan or dish search</td><td>Counting each device's free scans per day</td><td>Server memory only; cleared every day at midnight Taiwan time (and whenever the server restarts)</td></tr>
+<tr><td>IP address</td><td>Each connection</td><td>Daily per-IP limit to prevent abuse; never used to work out your location</td><td>Same as above, cleared daily</td></tr>
+<tr><td>What you write in Settings → Report a problem / suggestion (up to 1000 characters), the optional email, plus app version, Android version, phone model and language</td><td>When you tap Send</td><td>Our feedback server, used only to fix problems and improve the app; we reply only if you leave an email. Never sent to Gemini or any other third party</td><td>Kept until the issue is handled; no IP address or device identifier is stored. Email us to have it deleted</td></tr>
+</table>
+<p>When an error happens, the server logs only the type of error, never photos, text, device identifiers or IP addresses. The data above is never sold, never used for advertising, and never given to any third party other than Google Gemini.</p>
+
+<h2>Google Gemini</h2>
+<p>We use the paid Gemini API service. Under Google's <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a>, photos and responses sent to the paid service <b>are not used to improve Google's products or train models</b>. Google keeps them for a limited period solely to detect violations of its usage policy and for legally required disclosures. Photos may be processed transiently in any country where Google has facilities.</p>
+
+<h2>Data that stays on your phone</h2>
+<table>
+<tr><th>Data</th><th>Purpose</th><th>Storage</th></tr>
+<tr><td>Food log (name, amount, calories, macros, meal, time)</td><td>Today screen, calendar, entry details</td><td>Local app database</td></tr>
+<tr><td>Meal thumbnails (480 px on the long side)</td><td>Pictures shown in your log</td><td>App-private folder; deleted together with the entry</td></tr>
+<tr><td>Onboarding answers (sex, age, height, weight, activity level, goal) and daily weight</td><td>Calculating your daily calorie and macro targets; when you use AI nutrition Q&amp;A, a summary is sent with your question (see above)</td><td>Local app database</td></tr>
+<tr><td>Weight, steps and active calories read from Health Connect (only after you tap "Connect Health Connect" and grant access)</td><td>Weight is added to your daily weight log (days you already logged are not overwritten; the latest entry updates your daily targets); steps and active calories are only shown on the Today screen and not stored</td><td>Local app database; never written back to Health Connect or sent to our server (but if an imported weight becomes your latest weight, it is included in the profile summary sent with AI nutrition Q&amp;A, see above)</td></tr>
+<tr><td>Free-scan count cache, settings</td><td>Showing how many scans are left</td><td>Local app database</td></tr>
+</table>
+<p>The "Ingredients" and "My recipe" tabs search a nutrition database built into the app (Taiwan FDA food composition data) and work offline.</p>
+<p>If Android system backup is turned on, Android encrypts and backs up the app's data to <b>your own</b> Google account so it can be restored on a new phone. This is an Android feature; we cannot see these backups. You can turn backup off in system settings.</p>
+
+<h2>Permissions</h2>
+<ul>
+<li><b>Camera</b>: used only when you tap "Take photo". The app explains why first; if you say no, you can still pick a photo from your gallery or search by text.</li>
+<li><b>Photos</b>: uses the system photo picker, so the app only gets the one photo you choose.</li>
+<li><b>Internet</b>: used only to send the requests listed above.</li>
+<li><b>Health Connect (weight, steps, active calories; read only)</b>: optional; you are asked only when you tap Connect in Settings → Health Connect, and you can revoke access in Health Connect at any time.</li>
+</ul>
+
+<h2>Payments</h2>
+<p>Subscriptions are processed by Google Play. This app never receives your payment details. See Google's Privacy Policy for how Google handles that data.</p>
+
+<h2>Age</h2>
+<p>This app is for users 18 and older. It is not directed at minors and does not knowingly collect their data.</p>
+
+<h2>Deleting your data</h2>
+<p>Our server keeps no photos or text, and device identifiers and IP addresses are cleared automatically every day. The only thing we keep is a report or suggestion you send; to delete it, email us with roughly when you sent it or what it said and we will delete it. On your phone you can delete entries one by one on the entry details screen. To delete everything at once (entries, photos, questionnaire, weight), use Settings → Clear all data in the app; after two confirmations it is deleted immediately and cannot be undone. Clearing the app's data in system settings (Settings → Apps → Dishlens → Storage → Clear data) or uninstalling the app also removes everything.</p>
+
+<h2>Medical disclaimer</h2>
+<p>Calories and macros are AI estimates for reference only. This app is not a medical device and does not provide diagnosis, treatment or medical advice.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, this page and its effective date will be updated.</p>
+</div>
+</body>
+</html>
