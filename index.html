@@ -28,6 +28,7 @@ hr{margin:3em 0}.muted{color:#667}
 <tr><td>你在「AI 營養問答」輸入的問題（最多 200 字），連同問卷摘要：性別、年齡、身高、最新體重、目標、飲食類型、每日熱量與營養素目標</td><td>按「問」時</td><td>同上，讓 Gemini 依你的資料回答；回答若含治療、診斷等醫療字眼會被伺服器整則換成「請詢問醫師或營養師」</td><td>同上</td></tr>
 <tr><td>今日頁「下一餐吃什麼」：一句固定的問題；選「依剩餘熱量」時另附今天還剩的熱量、蛋白質、碳水、脂肪，以及上一列的問卷摘要（選「純建議」時不附）</td><td>按「給建議」時</td><td>同上，讓 Gemini 建議下一餐</td><td>同上</td></tr>
 <tr><td>包裝條碼的數字</td><td>掃到條碼時</td><td>由手機直接連到 Open Food Facts（world.openfoodfacts.org，非營利的開放食品資料庫）查這項商品的營養標示；不經過我們的伺服器、不附裝置識別碼。對方和任何網站一樣看得到你的 IP 位址</td><td>我們不保存；Open Food Facts 的處理方式見其隱私權政策</td></tr>
+<tr><td>介面語系（繁體中文或英文）</td><td>每次辨識、料理搜尋、食譜、問答、下一餐建議</td><td>決定菜名、食譜、回答用哪一種語言</td><td>不儲存，處理完就丟棄</td></tr>
 <tr><td>裝置識別碼（Android ID）</td><td>每次辨識、料理搜尋、食譜、問答、下一餐建議</td><td>計算每台裝置每天的免費辨識次數與每日使用上限</td><td>只存在伺服器記憶體，每天台灣時間午夜清空（伺服器重啟也會清空）</td></tr>
 <tr><td>IP 位址</td><td>每次連線</td><td>每個 IP 每天的次數上限，防止濫用；不拿來推算你的位置</td><td>同上，每天清空</td></tr>
 <tr><td>你在「設定 → 回報問題／建議」寫的內容（最多 1000 字）、選填的 email，以及 App 版本、Android 版本、手機型號、語系</td><td>按「送出」時</td><td>我們的回饋伺服器，只拿來修問題、改進 App，留了 email 才會回信；不送給 Gemini 或其他第三方</td><td>保存到問題處理完畢；不存 IP 與裝置識別碼。可寫信到聯絡信箱要求刪除</td></tr>
@@ -43,7 +44,7 @@ hr{margin:3em 0}.muted{color:#667}
 <tr><td>飲食紀錄（品名、份量、熱量、營養素、餐別、時間）</td><td>今日頁、日曆、紀錄詳情</td><td>App 內的資料庫</td></tr>
 <tr><td>餐點縮圖（長邊 480 像素）</td><td>紀錄裡的小圖和大圖</td><td>App 的私有資料夾；刪掉紀錄就一併刪除</td></tr>
 <tr><td>首次問卷（性別、年齡、身高、體重、活動量、目標）與每日體重</td><td>計算每日熱量和營養素目標；使用 AI 營養問答時摘要會附在問題裡送出（見上表）</td><td>App 內的資料庫</td></tr>
-<tr><td>從 Health Connect 讀取的體重、步數、運動消耗（只在你按「連接 Health Connect」並授權後）</td><td>體重寫進每日體重（那天已有的不覆蓋，最新一筆會更新每日目標）；步數與運動消耗只顯示在今日頁、不另外存</td><td>App 內的資料庫；不寫回 Health Connect、不傳到伺服器（但匯入的體重若成為最新一筆，使用 AI 營養問答時會跟其他問卷摘要一起送出，見上表）</td></tr>
+<tr><td>從 Health Connect 讀取的體重、步數、運動消耗（只在你按「連接 Health Connect」並授權後）</td><td>體重寫進每日體重、畫體重趨勢（那天已有的不覆蓋；不會改你問卷填的體重與每日目標）；步數與運動消耗只顯示在今日頁、不另外存</td><td>App 內的資料庫；不寫回 Health Connect、不傳到伺服器、不送給任何 AI 或第三方</td></tr>
 <tr><td>免費次數快取、設定</td><td>顯示剩餘次數</td><td>App 內的資料庫</td></tr>
 </table>
 <p>「食材」與「自己配」查的是 App 內建的衛福部食品營養成分資料庫，不連網。</p>
@@ -92,6 +93,7 @@ hr{margin:3em 0}.muted{color:#667}
 <tr><td>Question you type in "AI nutrition Q&amp;A" (up to 200 characters), with a questionnaire summary: sex, age, height, latest weight, goal, diet type, daily calorie and macro targets</td><td>When you tap to ask</td><td>Same as above, so Gemini can answer based on your data; if an answer contains medical words such as treatment or diagnosis, the server replaces it with "please ask a doctor or dietitian"</td><td>Same as above</td></tr>
 <tr><td>"What to eat next" on the Today screen: one fixed question; in "Based on calories left" mode it also includes the calories, protein, carbs and fat you have left today and the questionnaire summary from the row above (not included in "Just suggest" mode)</td><td>When you tap to get a suggestion</td><td>Same as above, so Gemini can suggest your next meal</td><td>Same as above</td></tr>
 <tr><td>The number of a package barcode</td><td>When a barcode is scanned</td><td>Sent directly from your phone to Open Food Facts (world.openfoodfacts.org, a non-profit open food database) to look up that product's nutrition label. It does not go through our server and no device identifier is attached. Like any website, they can see your IP address</td><td>We keep nothing; see the Open Food Facts privacy policy for how they handle it</td></tr>
+<tr><td>App language (Traditional Chinese or English)</td><td>Each scan, dish search, recipe, question or next-meal suggestion</td><td>Choosing the language of dish names, recipes and answers</td><td>Not stored; discarded after the request</td></tr>
 <tr><td>Device identifier (Android ID)</td><td>Each scan, dish search, recipe, question or next-meal suggestion</td><td>Counting each device's free scans per day and its daily usage limit</td><td>Server memory only; cleared every day at midnight Taiwan time (and whenever the server restarts)</td></tr>
 <tr><td>IP address</td><td>Each connection</td><td>Daily per-IP limit to prevent abuse; never used to work out your location</td><td>Same as above, cleared daily</td></tr>
 <tr><td>What you write in Settings → Report a problem / suggestion (up to 1000 characters), the optional email, plus app version, Android version, phone model and language</td><td>When you tap Send</td><td>Our feedback server, used only to fix problems and improve the app; we reply only if you leave an email. Never sent to Gemini or any other third party</td><td>Kept until the issue is handled; no IP address or device identifier is stored. Email us to have it deleted</td></tr>
@@ -107,7 +109,7 @@ hr{margin:3em 0}.muted{color:#667}
 <tr><td>Food log (name, amount, calories, macros, meal, time)</td><td>Today screen, calendar, entry details</td><td>Local app database</td></tr>
 <tr><td>Meal thumbnails (480 px on the long side)</td><td>Pictures shown in your log</td><td>App-private folder; deleted together with the entry</td></tr>
 <tr><td>Onboarding answers (sex, age, height, weight, activity level, goal) and daily weight</td><td>Calculating your daily calorie and macro targets; when you use AI nutrition Q&amp;A, a summary is sent with your question (see above)</td><td>Local app database</td></tr>
-<tr><td>Weight, steps and active calories read from Health Connect (only after you tap "Connect Health Connect" and grant access)</td><td>Weight is added to your daily weight log (days you already logged are not overwritten; the latest entry updates your daily targets); steps and active calories are only shown on the Today screen and not stored</td><td>Local app database; never written back to Health Connect or sent to our server (but if an imported weight becomes your latest weight, it is included in the profile summary sent with AI nutrition Q&amp;A, see above)</td></tr>
+<tr><td>Weight, steps and active calories read from Health Connect (only after you tap "Connect Health Connect" and grant access)</td><td>Weight is added to your daily weight log and weight trend chart (days you already logged are not overwritten; it does not change the weight in your profile or your daily targets); steps and active calories are only shown on the Today screen and not stored</td><td>Local app database; never written back to Health Connect, never sent to our server, and never shared with any AI service or third party</td></tr>
 <tr><td>Free-scan count cache, settings</td><td>Showing how many scans are left</td><td>Local app database</td></tr>
 </table>
 <p>The "Ingredients" and "My recipe" tabs search a nutrition database built into the app (Taiwan FDA food composition data) and work offline.</p>
