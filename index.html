@@ -17,7 +17,7 @@ hr{margin:3em 0}.muted{color:#667}
 <p class="muted">開發者：Hearthforge Studio（個人開發者）｜生效日：2026-12-30｜伺服器位置：台灣｜聯絡信箱：<a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a></p>
 
 <h2>一句話</h2>
-<p>你的飲食紀錄、餐點縮圖、問卷和體重都只存在你的手機上。只有你按「拍照辨識」、「料理」搜尋、「AI 食譜」、「AI 營養問答」或「下一餐吃什麼」時，那張照片或那些文字（營養問答與下一餐建議會附上問卷摘要）會經由我們的伺服器送到 Google Gemini；伺服器不存照片、不存文字。掃包裝條碼時，條碼數字會由手機直接送到開放資料庫 Open Food Facts 查詢。只有你主動「回報問題／建議」時，那則內容才會保存下來。沒有帳號、沒有廣告、沒有分析追蹤。</p>
+<p>你的飲食紀錄、餐點縮圖、問卷和體重都只存在你的手機上。只有你按「拍照辨識」、「料理」搜尋、「AI 食譜」、「AI 營養問答」或「下一餐吃什麼」時，那張照片或那些文字（營養問答與下一餐建議會附上問卷摘要）會經由我們的伺服器送到 Google Gemini；伺服器不存照片、不存文字。掃包裝條碼時，條碼數字會由手機直接送到開放資料庫 Open Food Facts 查詢。只有你主動「回報問題／建議」時，那則內容才會保存下來。沒有帳號、沒有分析追蹤；免費版有一格 Google AdMob 廣告（見下方「廣告」）。</p>
 
 <h2>離開手機的資料</h2>
 <table>
@@ -28,12 +28,13 @@ hr{margin:3em 0}.muted{color:#667}
 <tr><td>你在「AI 營養問答」輸入的問題（最多 200 字），連同問卷摘要：性別、年齡、身高、最新體重、目標、飲食類型、每日熱量與營養素目標</td><td>按「問」時</td><td>同上，讓 Gemini 依你的資料回答；回答若含治療、診斷等醫療字眼會被伺服器整則換成「請詢問醫師或營養師」</td><td>同上</td></tr>
 <tr><td>今日頁「下一餐吃什麼」：一句固定的問題；選「依剩餘熱量」時另附今天還剩的熱量、蛋白質、碳水、脂肪，以及上一列的問卷摘要（選「純建議」時不附）</td><td>按「給建議」時</td><td>同上，讓 Gemini 建議下一餐</td><td>同上</td></tr>
 <tr><td>包裝條碼的數字</td><td>掃到條碼時</td><td>由手機直接連到 Open Food Facts（world.openfoodfacts.org，非營利的開放食品資料庫）查這項商品的營養標示；不經過我們的伺服器、不附裝置識別碼。對方和任何網站一樣看得到你的 IP 位址</td><td>我們不保存；Open Food Facts 的處理方式見其隱私權政策</td></tr>
-<tr><td>介面語系（繁體中文或英文）</td><td>每次辨識、料理搜尋、食譜、問答、下一餐建議</td><td>決定菜名、食譜、回答用哪一種語言</td><td>不儲存，處理完就丟棄</td></tr>
+<tr><td>介面語系（例如繁體中文、英文、日文）</td><td>每次辨識、料理搜尋、食譜、問答、下一餐建議</td><td>決定菜名、食譜、回答用哪一種語言</td><td>不儲存，處理完就丟棄</td></tr>
+<tr><td>Play Integrity 驗證碼（手機上的 Google Play 服務產生，內容是「這個 App 是不是從 Google Play 安裝、手機有沒有被改過」的判定，不含你的照片、文字或帳號）</td><td>免費版每次使用 AI 功能時</td><td>擋掉被改過的 App 與自動化濫用；我們的伺服器把它交給 Google 解開，只看判定結果</td><td>不儲存，處理完就丟棄</td></tr>
 <tr><td>裝置識別碼（Android ID）</td><td>每次辨識、料理搜尋、食譜、問答、下一餐建議</td><td>計算每台裝置每天的免費辨識次數與每日使用上限</td><td>只存在伺服器記憶體，每天台灣時間午夜清空（伺服器重啟也會清空）</td></tr>
 <tr><td>IP 位址</td><td>每次連線</td><td>每個 IP 每天的次數上限，防止濫用；不拿來推算你的位置</td><td>同上，每天清空</td></tr>
 <tr><td>你在「設定 → 回報問題／建議」寫的內容（最多 1000 字）、選填的 email，以及 App 版本、Android 版本、手機型號、語系</td><td>按「送出」時</td><td>我們的回饋伺服器，只拿來修問題、改進 App，留了 email 才會回信；不送給 Gemini 或其他第三方</td><td>保存到問題處理完畢；不存 IP 與裝置識別碼。可寫信到聯絡信箱要求刪除</td></tr>
 </table>
-<p>伺服器發生錯誤時只記錄錯誤類型，不記錄照片、文字、裝置識別碼或 IP。上表的資料不會出售、不用於廣告；除了上表列出的 Google Gemini 與 Open Food Facts，不會給其他第三方（免費版的廣告由 Google 的 SDK 直接在手機上處理，見下方「廣告」）。</p>
+<p>伺服器發生錯誤時只記錄錯誤類型，不記錄照片、文字、裝置識別碼或 IP。上表的資料不會出售、不用於廣告；除了上表列出的 Google Gemini、Google Play Integrity 與 Open Food Facts，不會給其他第三方（免費版的廣告由 Google 的 SDK 直接在手機上處理，見下方「廣告」）。</p>
 
 <h2>Google Gemini</h2>
 <p>我們使用 Gemini API 的付費服務。依 Google 的 <a href="https://ai.google.dev/gemini-api/terms">Gemini API 附加服務條款</a>，付費服務的照片與回應<b>不會被拿來改進 Google 的產品或訓練模型</b>；Google 會保留一段有限期間，只用於偵測違反使用政策的行為與法律要求的揭露。照片可能在 Google 設有設施的國家暫存處理。</p>
@@ -87,7 +88,7 @@ hr{margin:3em 0}.muted{color:#667}
 <p class="muted">Developer: Hearthforge Studio (individual developer) | Effective date: 2026-12-30 | Server location: Taiwan | Contact: <a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a></p>
 
 <h2>In short</h2>
-<p>Your food log, meal thumbnails, questionnaire answers and weight stay on your phone. Only when you tap "scan", search on the "Dishes" tab, or use "AI recipes", "AI nutrition Q&amp;A" or "What to eat next" is that photo or text (Q&amp;A and next-meal suggestions also include a summary of your questionnaire) sent through our server to Google Gemini. Our server does not keep photos or text. When you scan a package barcode, your phone sends the barcode number directly to the open database Open Food Facts to look it up. Only a problem report or suggestion you choose to send is kept. There are no accounts, no ads and no analytics.</p>
+<p>Your food log, meal thumbnails, questionnaire answers and weight stay on your phone. Only when you tap "scan", search on the "Dishes" tab, or use "AI recipes", "AI nutrition Q&amp;A" or "What to eat next" is that photo or text (Q&amp;A and next-meal suggestions also include a summary of your questionnaire) sent through our server to Google Gemini. Our server does not keep photos or text. When you scan a package barcode, your phone sends the barcode number directly to the open database Open Food Facts to look it up. Only a problem report or suggestion you choose to send is kept. There are no accounts and no analytics; the free plan shows one Google AdMob ad (see “Ads” below).</p>
 
 <h2>Data that leaves your phone</h2>
 <table>
@@ -98,12 +99,13 @@ hr{margin:3em 0}.muted{color:#667}
 <tr><td>Question you type in "AI nutrition Q&amp;A" (up to 200 characters), with a questionnaire summary: sex, age, height, latest weight, goal, diet type, daily calorie and macro targets</td><td>When you tap to ask</td><td>Same as above, so Gemini can answer based on your data; if an answer contains medical words such as treatment or diagnosis, the server replaces it with "please ask a doctor or dietitian"</td><td>Same as above</td></tr>
 <tr><td>"What to eat next" on the Today screen: one fixed question; in "Based on calories left" mode it also includes the calories, protein, carbs and fat you have left today and the questionnaire summary from the row above (not included in "Just suggest" mode)</td><td>When you tap to get a suggestion</td><td>Same as above, so Gemini can suggest your next meal</td><td>Same as above</td></tr>
 <tr><td>The number of a package barcode</td><td>When a barcode is scanned</td><td>Sent directly from your phone to Open Food Facts (world.openfoodfacts.org, a non-profit open food database) to look up that product's nutrition label. It does not go through our server and no device identifier is attached. Like any website, they can see your IP address</td><td>We keep nothing; see the Open Food Facts privacy policy for how they handle it</td></tr>
-<tr><td>App language (Traditional Chinese or English)</td><td>Each scan, dish search, recipe, question or next-meal suggestion</td><td>Choosing the language of dish names, recipes and answers</td><td>Not stored; discarded after the request</td></tr>
+<tr><td>App language (for example Traditional Chinese, English, Japanese)</td><td>Each scan, dish search, recipe, question or next-meal suggestion</td><td>Choosing the language of dish names, recipes and answers</td><td>Not stored; discarded after the request</td></tr>
+<tr><td>Play Integrity token (generated by Google Play services on your phone; it says whether this app was installed from Google Play and whether the device has been tampered with, and contains no photos, text or account details)</td><td>Each AI request on the free plan</td><td>Blocking modified apps and automated abuse; our server hands it to Google to decode and only looks at the verdict</td><td>Not stored; discarded after the request</td></tr>
 <tr><td>Device identifier (Android ID)</td><td>Each scan, dish search, recipe, question or next-meal suggestion</td><td>Counting each device's free scans per day and its daily usage limit</td><td>Server memory only; cleared every day at midnight Taiwan time (and whenever the server restarts)</td></tr>
 <tr><td>IP address</td><td>Each connection</td><td>Daily per-IP limit to prevent abuse; never used to work out your location</td><td>Same as above, cleared daily</td></tr>
 <tr><td>What you write in Settings → Report a problem / suggestion (up to 1000 characters), the optional email, plus app version, Android version, phone model and language</td><td>When you tap Send</td><td>Our feedback server, used only to fix problems and improve the app; we reply only if you leave an email. Never sent to Gemini or any other third party</td><td>Kept until the issue is handled; no IP address or device identifier is stored. Email us to have it deleted</td></tr>
 </table>
-<p>When an error happens, the server logs only the type of error, never photos, text, device identifiers or IP addresses. The data above is never sold, never used for advertising, and never given to any third party other than Google Gemini and Open Food Facts as listed above (ads in the free plan are handled on your phone by Google's SDK; see “Ads” below).</p>
+<p>When an error happens, the server logs only the type of error, never photos, text, device identifiers or IP addresses. The data above is never sold, never used for advertising, and never given to any third party other than Google Gemini, Google Play Integrity and Open Food Facts as listed above (ads in the free plan are handled on your phone by Google's SDK; see “Ads” below).</p>
 
 <h2>Google Gemini</h2>
 <p>We use the paid Gemini API service. Under Google's <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a>, photos and responses sent to the paid service <b>are not used to improve Google's products or train models</b>. Google keeps them for a limited period solely to detect violations of its usage policy and for legally required disclosures. Photos may be processed transiently in any country where Google has facilities.</p>
